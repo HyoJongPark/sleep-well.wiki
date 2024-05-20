@@ -2,4 +2,6 @@
 <ul>
   <li><a href="https://github.com/HyoJongPark/sleep-well/wiki/Commit-Convention">✍🏻 Commit Convention</a></li>
   <br>
+<li><a href="https://github.com/HyoJongPark/sleep-well/wiki/Use-Case">🛌 Use Case</a></li>
+  <br>
 </ul>
